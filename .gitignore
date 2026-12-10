@@ -1,0 +1,16 @@
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Secrets (API keys, Kaggle tokens)
+.env
+kaggle.json
+
+# Datasets are often large (GitHub rejects files over 100 MB).
+# Keep them local; list where each one came from in datasets/README.md.
+datasets/*
+!datasets/README.md
+
+# OS files
+.DS_Store
