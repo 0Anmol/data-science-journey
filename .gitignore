@@ -14,3 +14,6 @@ datasets/*
 
 # OS files
 .DS_Store
+
+# Virtual environment
+.venv/
