@@ -14,14 +14,14 @@
 # print(sum)    
 
 
-# a = [1,2,3,1,2,3,1,2,3,1,2,3,45,6,4,455,7,89]
-# d={}
-# for i in a:
-#     if i in d.keys():
-#         d[i]+=1
-#     else:
-#         d[i]=1
-# print(d)            
+a = [1,2,3,1,2,3,1,2,3,1,2,3,45,6,4,455,7,89]
+d={}
+for i in a:
+    if i in d.keys():
+        d[i]+=1
+    else:
+        d[i]=1
+print(d)            
 
 
 # for i in d2:
