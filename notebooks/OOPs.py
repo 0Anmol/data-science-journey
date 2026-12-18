@@ -74,3 +74,17 @@
 #         self.pockets = pockets
 
 
+#lambda function
+# add = lambda a : "even" if a %2 == 0 else "odd"
+# print(add(24))
+
+# a = [1,2,3,4]
+
+# result = map(lambda x : x*2,a)
+
+# print(list(result))
+
+# a = [1,2,3,4,5,6,7,8,9]
+
+# res = filter(lambda x : True if x%2 == 0 else False,a)
+# print(list(res))
